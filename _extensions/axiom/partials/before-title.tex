@@ -33,6 +33,7 @@
 
 \newfontfamily\axiomserif[
   Path={$axiom-font-dir$/newsreader/},
+  Ligatures=TeX,
   UprightFont={Newsreader16pt-Regular.ttf},
   ItalicFont={Newsreader16pt-Italic.ttf},
   BoldFont={Newsreader16pt-SemiBold.ttf},
@@ -72,11 +73,14 @@
   {\thesubsubsection}{0.7em}{}
 
 \renewcommand{\footnotesize}{\fontsize{9}{11}\selectfont\sffamily}
+\AtBeginEnvironment{Highlighting}{\fontsize{8.5}{10.5}\selectfont}
 \newcommand{\axiombibliographyhref}[2]{%
   \unskip\newline\axiomoriginalhref{#1}{\nolinkurl{#2}}%
 }
 \AtBeginEnvironment{CSLReferences}{%
+  \fontsize{9.5}{12.5}\selectfont%
   \urlstyle{same}%
+  \interlinepenalty=10000%
   \let\axiomoriginalhref\href
   \let\href\axiombibliographyhref
 }
