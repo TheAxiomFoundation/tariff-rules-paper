@@ -1,0 +1,4 @@
+project:
+  render:
+    - paper.qmd
+  post-render: _extensions/axiom/legacy-code-anchor.lua

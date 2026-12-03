@@ -9,8 +9,6 @@ status: |
   Certification status (certificate `us-tariff-duty`, `axiom-oracles` `main` at `68ebb9cd7`, updated from `110b4dd6c` / `ea88758d2`): all four premises are computed and the certificate is decidable; its verdict is no. Conformant is false: the full-schedule comparison (a Yale-defined trajectory quotient of 9,913,304 evaluated cells out of 68,417,040 full-universe interval-cells, including 1,150,452 non-ad-valorem cells compared on authority components only) has zero unexplained mismatches across 15 observed disposition classes. The report declares 16 classes with receipts. Two of the observed classes remain axiom-attributed and open, covering 1,592,236 units in the forced-labor (1,499,038) and Brazil (93,198) Section 301 entry feeds, so the leg does not count as clean. Exercised is true (strict audited bridges over 19,118,619 cases; 15 fields varied, 15 constant entry-level facts and action-family flags disclosed). Executable is false (`computed_fail`: 100 chapter schedule outputs and one witness output are compile-bound, but only 10 reviewed values replay on one non-promised witness output, and engine binary provenance is SHA-256-only without a proven source build). Closed is false (`computed_open`: 16 pending seed instruments with additional families and four discovery channels open and an unknown denominator, 100 chapter schedule outputs and one witness output compiled separately with composition into a single program still open, and at least 31 open dependencies under seed-only enumeration, including 9802 partial value, Section 338, non-metal Section 232, the 2018 China lists, historical vintages, and unfed action families). Not certified, with its burndown named.
 bibliography: research/references.bib
 link-citations: true
-filters:
-  - _extensions/axiom/legacy-code-anchor.lua
 format:
   axiom-paper-pdf: default
 ---
@@ -928,7 +926,14 @@ review-round counts remain development provenance.
 - Witness snapshot: `axiom-oracles` `dc1da3af067c50fa7138458faf3703b4b9efd7cb` (reconciliation report and dispositions)
 - Corpus feedstock: `axiom-corpus` `bef19f24206a9de4ef29d9ba2b5924f3cc6a00c6` (Revision 15 schedule and chapter-99 notes)
 - Generated schedule spine and compositions: `rulespec-us` `f062088f` (spine), `747d54f5` (compositions), `956a5474` (action-incidence tables), `96d5e7c1` (decoupled compositions and heading `9903.82.02` steel component)
-- Program certificate (`us-tariff-duty`): `axiom-oracles` `main` at `68ebb9cd7` (updated from initial mint `110b4dd6c` and re-mint `ea88758d2`)
+- Program certificate (`us-tariff-duty`): `axiom-oracles` at `68ebb9cd7`
+  (updated from initial mint `110b4dd6c` and re-mint `ea88758d2`).
+  [Certificate](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/certificates/us-tariff-duty.json),
+  [schedule report](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/detail/us-tariff-schedule.json),
+  [exercise census](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/exercise-census.json)
+  and [receipt](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/axiom_oracles/bridges/exercise_receipts/us-tariff-schedule.json),
+  [execution receipt](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/executable/us-tariff-witness.json),
+  and [closure ledger](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/closure/us-tariff-duty.yaml).
 
 The gate evidence archive remains in the project lane pending archival
 release. No archival release accompanies this working paper.

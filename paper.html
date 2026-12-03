@@ -25,6 +25,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 /* CSS for citations */
 div.csl-bib-body { }
 div.csl-entry {
@@ -61,6 +96,12 @@ div.csl-indent {
 
 
 <link rel="stylesheet" href="_extensions/axiom/fonts.css">
+<style>
+  :root {
+    --color-accent: #d97706;
+    --color-accent-hover: #b45309;
+  }
+</style>
 </head>
 
 <body class="quarto-light">
@@ -91,13 +132,6 @@ div.csl-indent {
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="paper.pdf"><i class="bi bi-file-pdf"></i>PDF (axiom-paper)</a></li></ul></div></nav>
 </div>
 <main class="content" id="quarto-document-content">
-
-<style>
-  :root {
-    --color-accent: #d97706;
-    --color-accent-hover: #b45309;
-  }
-</style>
 
 <header id="title-block-header" class="quarto-title-block axiom-title-block">
   <div class="axiom-kicker">
@@ -147,82 +181,6 @@ div.csl-indent {
 <p>Three properties follow, and each one earns its keep in the 2025–26 record.</p>
 <p><strong>Changes cannot outrun their instruments.</strong> A version’s proof atoms cite corpus paths — a Federal Register document, a tariff-schedule heading at a specific revision — and the corpus is ingested under signed manifests before any encoding can reference it. There is no way to encode “the §232 aluminum rate doubled” ahead of possessing the proclamation that doubled it, and the citation carries an excerpt, so a reviewer checks the claim against quoted text rather than against a maintainer’s memory.</p>
 <p><strong>Endings are law, not deletions.</strong> The IEEPA termination that opened <a href="#sec-intro" class="quarto-xref">Section&nbsp;1</a> is encoded as a rule, not as the removal of one:</p>
-
-
-
-
-
-<meta charset="utf-8">
-<meta name="generator" content="quarto">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-
-
-<title>quarto-inputec0e99eea2665f46</title>
-<style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
-code{white-space: pre-wrap;}
-span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
-div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-ul.task-list{list-style: none;}
-ul.task-list li input[type="checkbox"] {
-  width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
-  vertical-align: middle;
-}
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
-</style>
-
-<!-- htmldependencies:E3FAD763 -->
-
-
-<link rel="stylesheet" href="_extensions/axiom/fonts.css">
-
-
-
-
-
-
-
-
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># source: overlays/ieepa/termination.yaml@dbf09f44 (rulespec-us, excerpt)</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at"> </span><span class="fu">name</span><span class="kw">:</span><span class="at"> terminated_ieepa_additional_ad_valorem_duty_rate</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">kind</span><span class="kw">:</span><span class="at"> parameter</span></span>
@@ -240,12 +198,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="kw">-</span><span class="at"> </span><span class="fu">effective_from</span><span class="kw">:</span><span class="at"> </span><span class="st">'2026-02-20'</span></span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="fu">      formula</span><span class="kw">: </span><span class="ch">|-</span></span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span id="cb1-18">        0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-
-
-
-
-
-
 <p>The terminated rate is a zero that took effect on February 20, 2026, citing the order that zeroed it — the panel this encoding generates carries the termination as a dated fact, exactly as it carries the imposition. One scope note, stated precisely: this encodes the <em>legal</em> endpoint, which is the semantics the reference panel publishes by default and the semantics we reconcile against in <a href="#sec-reconciliation" class="quarto-xref">Section&nbsp;3</a>. The operational wind-down of <a href="#sec-intro" class="quarto-xref">Section&nbsp;1</a> — CBP’s February 24 collection cutoff — is an agency bulletin, not a rule version in this encoding; a parallel collection-status series sourced from such bulletins is future work, and nothing in this paper’s data should be read as carrying it. A companion test evaluates the composed rates on the one-day period of February 20 itself and asserts that the additional duty no longer adds; the test is mandatory, so the change could not have merged without pinning its own boundary.</p>
 <p><strong>Schedule churn is encoded, not smoothed.</strong> When the trade commission issues a revision that restructures lines — consolidating headings, retiring statistical suffixes — that restructuring is itself a dated module (the aluminum family, for instance, carries a revision-12 consolidation module alongside its rate overlays). A downstream user never faces the silent question of which revision’s line structure a number refers to; the revision boundary is in the derivation.</p>
 <p>The engine’s operational semantics are part of the claim, not an implementation footnote. At the pinned engine revision <code>ffd82132</code>, they are:</p>
@@ -394,7 +346,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Witness snapshot: <code>axiom-oracles</code> <code>dc1da3af067c50fa7138458faf3703b4b9efd7cb</code> (reconciliation report and dispositions)</li>
 <li>Corpus feedstock: <code>axiom-corpus</code> <code>bef19f24206a9de4ef29d9ba2b5924f3cc6a00c6</code> (Revision 15 schedule and chapter-99 notes)</li>
 <li>Generated schedule spine and compositions: <code>rulespec-us</code> <code>f062088f</code> (spine), <code>747d54f5</code> (compositions), <code>956a5474</code> (action-incidence tables), <code>96d5e7c1</code> (decoupled compositions and heading <code>9903.82.02</code> steel component)</li>
-<li>Program certificate (<code>us-tariff-duty</code>): <code>axiom-oracles</code> <code>main</code> at <code>68ebb9cd7</code> (updated from initial mint <code>110b4dd6c</code> and re-mint <code>ea88758d2</code>)</li>
+<li>Program certificate (<code>us-tariff-duty</code>): <code>axiom-oracles</code> at <code>68ebb9cd7</code> (updated from initial mint <code>110b4dd6c</code> and re-mint <code>ea88758d2</code>). <a href="https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/certificates/us-tariff-duty.json">Certificate</a>, <a href="https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/detail/us-tariff-schedule.json">schedule report</a>, <a href="https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/exercise-census.json">exercise census</a> and <a href="https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/axiom_oracles/bridges/exercise_receipts/us-tariff-schedule.json">receipt</a>, <a href="https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/executable/us-tariff-witness.json">execution receipt</a>, and <a href="https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/closure/us-tariff-duty.yaml">closure ledger</a>.</li>
 </ul>
 <p>The gate evidence archive remains in the project lane pending archival release. No archival release accompanies this working paper.</p>
 <p><strong>AI-use disclosure.</strong> The encodings, generators, tests, and reviews described in <a href="#sec-generation" class="quarto-xref">Section&nbsp;5</a> were produced by AI agents under the stated gates, with human direction of scope, dispositions, upstream communication, and publication. This manuscript was drafted by the authoring agents from a primary-source-verified fact base and revised through hostile, round-diff, red-team, and fresh-eyes referee passes. The human author is responsible for all claims.</p>
