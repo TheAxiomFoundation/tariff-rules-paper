@@ -6,7 +6,7 @@ date-format: iso
 kicker: working paper
 revision: "4"
 status: |
-  Certification status (certificate `us-tariff-duty`, `axiom-oracles` `main` at `68ebb9cd7`, updated from `110b4dd6c` / `ea88758d2`): all four premises are computed and the certificate is decidable; its verdict is no. Conformant is false: the full-schedule comparison (a Yale-defined trajectory quotient of 9,913,304 evaluated cells out of 68,417,040 full-universe interval-cells, including 1,150,452 non-ad-valorem cells compared on authority components only) has zero unexplained mismatches under thirteen receipted disposition classes, but 1,592,236 units in two classes — forced-labor (1,499,038) and Brazil (93,198) Section 301 entry feeds — are axiom-attributed and open, so the leg does not count as clean. Exercised is true (strict audited bridges over 19,118,619 cases; 15 fields varied, 15 constant entry-level facts and action-family flags disclosed). Executable is false (`computed_fail`: 100 chapter schedule outputs and one witness output are compile-bound, but only 10 reviewed values replay on one non-promised witness output, and engine binary provenance is SHA-256-only without a proven source build). Closed is false (`computed_open`: 16 pending seed instruments with additional families and four discovery channels open and an unknown denominator, 100 chapter schedule outputs and one witness output compiled separately with composition into a single program still open, and at least 31 open dependencies under seed-only enumeration, including 9802 partial value, Section 338, non-metal Section 232, the 2018 China lists, historical vintages, and unfed action families). Not certified, with its burndown named.
+  Certification status (certificate `us-tariff-duty`, `axiom-oracles` `main` at `68ebb9cd7`, updated from `110b4dd6c` / `ea88758d2`): all four premises are computed and the certificate is decidable; its verdict is no. Conformant is false: the full-schedule comparison (a Yale-defined trajectory quotient of 9,913,304 evaluated cells out of 68,417,040 full-universe interval-cells, including 1,150,452 non-ad-valorem cells compared on authority components only) has zero unexplained mismatches across 15 observed disposition classes. The report declares 16 classes with receipts. Two of the observed classes remain axiom-attributed and open, covering 1,592,236 units in the forced-labor (1,499,038) and Brazil (93,198) Section 301 entry feeds, so the leg does not count as clean. Exercised is true (strict audited bridges over 19,118,619 cases; 15 fields varied, 15 constant entry-level facts and action-family flags disclosed). Executable is false (`computed_fail`: 100 chapter schedule outputs and one witness output are compile-bound, but only 10 reviewed values replay on one non-promised witness output, and engine binary provenance is SHA-256-only without a proven source build). Closed is false (`computed_open`: 16 pending seed instruments with additional families and four discovery channels open and an unknown denominator, 100 chapter schedule outputs and one witness output compiled separately with composition into a single program still open, and at least 31 open dependencies under seed-only enumeration, including 9802 partial value, Section 338, non-metal Section 232, the 2018 China lists, historical vintages, and unfed action families). Not certified, with its burndown named.
 bibliography: research/references.bib
 link-citations: true
 format:
@@ -174,6 +174,7 @@ maintainer's memory.
 @sec-intro is encoded as a rule, not as the removal of one:
 
 ```yaml
+
 # source: overlays/ieepa/termination.yaml@dbf09f44 (rulespec-us, excerpt)
 - name: terminated_ieepa_additional_ad_valorem_duty_rate
   kind: parameter
@@ -191,10 +192,6 @@ maintainer's memory.
     - effective_from: '2026-02-20'
       formula: |-
         0
-```
-
-```{=html}
-<div id="cb1-18"></div>
 ```
 
 The terminated rate is a zero that took effect on February 20, 2026,
