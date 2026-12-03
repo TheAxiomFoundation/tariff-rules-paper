@@ -6,7 +6,7 @@ date-format: iso
 kicker: working paper
 revision: "4"
 status: |
-  Certification status (certificate `us-tariff-duty`, `axiom-oracles` `main` at `68ebb9cd7`, updated from `110b4dd6c` / `ea88758d2`): all four premises are computed and the certificate is decidable; its verdict is no. Conformant is false: the full-schedule comparison (a Yale-defined trajectory quotient of 9,913,304 evaluated cells out of 68,417,040 full-universe interval-cells, including 1,150,452 non-ad-valorem cells compared on authority components only) has zero unexplained mismatches under thirteen receipted disposition classes, but 1,592,236 units in two classes — forced-labor (1,499,038) and Brazil (93,198) Section 301 entry feeds — are axiom-attributed and open, so the leg does not count as clean. Exercised is true (strict audited bridges over 19,118,619 cases; 15 fields varied, 15 constant entry-level facts and action-family flags disclosed). Executable is false (`computed_fail`: 101 chapter and witness programs compile, but only 10 reviewed values replay on one non-promised witness output, and engine binary provenance is SHA-256-only without a proven source build). Closed is false (`computed_open`: 16 pending seed instruments with additional families and four discovery channels open and an unknown denominator, 101 separately compiled chapter modules rather than one singular composed program, and at least 31 open dependencies under seed-only enumeration, including 9802 partial value, Section 338, non-metal Section 232, the 2018 China lists, historical vintages, and unfed action families). Not certified, with its burndown named.
+  Certification status (certificate `us-tariff-duty`, `axiom-oracles` `main` at `68ebb9cd7`, updated from `110b4dd6c` / `ea88758d2`): all four premises are computed and the certificate is decidable; its verdict is no. Conformant is false: the full-schedule comparison (a Yale-defined trajectory quotient of 9,913,304 evaluated cells out of 68,417,040 full-universe interval-cells, including 1,150,452 non-ad-valorem cells compared on authority components only) has zero unexplained mismatches across 15 observed disposition classes. The report declares 16 classes with receipts. Two of the observed classes remain axiom-attributed and open, covering 1,592,236 units in the forced-labor (1,499,038) and Brazil (93,198) Section 301 entry feeds, so the leg does not count as clean. Exercised is true (strict audited bridges over 19,118,619 cases; 15 fields varied, 15 constant entry-level facts and action-family flags disclosed). Executable is false (`computed_fail`: 100 chapter schedule outputs and one witness output are compile-bound, but only 10 reviewed values replay on one non-promised witness output, and engine binary provenance is SHA-256-only without a proven source build). Closed is false (`computed_open`: 16 pending seed instruments with additional families and four discovery channels open and an unknown denominator, 100 chapter schedule outputs and one witness output compiled separately with composition into a single program still open, and at least 31 open dependencies under seed-only enumeration, including 9802 partial value, Section 338, non-metal Section 232, the 2018 China lists, historical vintages, and unfed action families). Not certified, with its burndown named.
 bibliography: research/references.bib
 link-citations: true
 format:
@@ -32,10 +32,19 @@ schedule spine to 13,790 rated lines, 100 per-chapter compositions, and
 25 grounded action-membership tables under identity, differential,
 mutation, and byte-reproducibility gates. These schedule-scale artifacts
 pass their generation gates; the program's machine-checked certificate
-is decidable and its verdict is no, with the remaining encoding and
-execution gaps named inside it, and the witness composition still lacks
-a fail-closed off-slice guard. The companion paper reports the
+is decidable and its verdict is no, with the encoding and execution
+gaps found by its checks named inside it, and the witness composition
+still lacks a fail-closed off-slice guard. The companion paper reports the
 weighted-rate analysis [@tariff_rates_companion].
+
+```{=html}
+<div id="why-2026-broke-tariff-lookup"></div>
+<div id="toc-why-2026-broke-tariff-lookup"></div>
+```
+
+```{=latex}
+\Needspace{5\baselineskip}
+```
 
 # Why 2026 broke tariff lookup {#sec-intro}
 
@@ -133,6 +142,11 @@ somewhere; it is not one independently representative line per
 authority family. Weighted rate constructs and their application to
 trade data belong to the companion estimation paper
 [@tariff_rates_companion].
+
+```{=html}
+<div id="what-a-tariff-change-is-formally"></div>
+<div id="toc-what-a-tariff-change-is-formally"></div>
+```
 
 # What a tariff change is, formally {#sec-formal}
 
@@ -293,6 +307,11 @@ otherwise-terminated stack. The "two defensible answers" of @sec-intro
 become two different, explicit functions — and this paper's panel
 computes the legal-date one.
 
+```{=html}
+<div id="cross-implementation-reconciliation-against-an-independent-tracker"></div>
+<div id="toc-cross-implementation-reconciliation-against-an-independent-tracker"></div>
+```
+
 # Cross-implementation reconciliation against an independent tracker {#sec-reconciliation}
 
 An encoding of tariff law can be internally consistent and wrong. The
@@ -433,6 +452,11 @@ per-vintage line-level panel as a release artifact (issue #26). Because
 that measurement receipt is not committed at the named pins, this paper
 does not use its numerical value as evidence.
 
+```{=html}
+<div id="when-the-oracle-disagrees-dispositions-with-legal-derivations"></div>
+<div id="toc-when-the-oracle-disagrees-dispositions-with-legal-derivations"></div>
+```
+
 # When the oracle disagrees: dispositions with legal derivations {#sec-dispositions}
 
 A conformance run that ends in disagreement forces a choice with three
@@ -542,6 +566,11 @@ a counter-derivation converts them to encoding bugs. Either outcome
 improves the public record, which is the point of validating in the
 open.
 
+```{=html}
+<div id="deterministic-generation-and-evidence-gates"></div>
+<div id="toc-deterministic-generation-and-evidence-gates"></div>
+```
+
 # Deterministic generation and evidence gates {#sec-generation}
 
 Every reported result is tied either to a committed pin or to an
@@ -592,6 +621,11 @@ Within this project, the useful products of adversarial review were
 the defects it exposed and the tests and receipts added in response.
 Those artifacts, rather than a trajectory toward a no-finding verdict,
 carry the evidentiary weight.
+
+```{=html}
+<div id="deterministic-generation-at-schedule-scale"></div>
+<div id="toc-deterministic-generation-at-schedule-scale"></div>
+```
 
 ## Deterministic generation at schedule scale {#sec-spine}
 
@@ -647,6 +681,11 @@ what the schedule says, at full coverage, and leave the five-line
 witness composition of @sec-formal and @sec-reconciliation untouched.
 The next subsection lands that deferred layer.
 
+```{=html}
+<div id="composition-at-schedule-scale-and-its-measured-boundary"></div>
+<div id="toc-composition-at-schedule-scale-and-its-measured-boundary"></div>
+```
+
 ## Composition at schedule scale and its measured boundary {#sec-composition}
 
 The composition layer extends the same way: a second deterministic
@@ -676,6 +715,15 @@ lines outside the overlay actions. The action-incidence layer removes
 that composition boundary by replacing exemplar equalities with
 grounded membership semantics while retaining the hand-built witness as
 its oracle.
+
+```{=html}
+<div id="encoding-the-action-incidence-layer"></div>
+<div id="toc-encoding-the-action-incidence-layer"></div>
+```
+
+```{=latex}
+\Needspace{5\baselineskip}
+```
 
 ## Encoding the action-incidence layer {#sec-incidence}
 
@@ -724,6 +772,11 @@ column-2 rates (issue #28) and the expired Section 201 solar safeguard
 revision. @tbl-artifacts summarizes the schedule-scale artifacts,
 generation gates, and current certificate premises.
 
+```{=html}
+<div id="uses-and-limits"></div>
+<div id="toc-uses-and-limits"></div>
+```
+
 # Uses and limits {#sec-limits}
 
 The witness-slice conformance result of @sec-reconciliation is confined
@@ -745,8 +798,8 @@ trajectory quotient of 9,913,304 evaluated cells, the program's
 machine-checked certificate (`us-tariff-duty`, summarized in the status
 note above and @tbl-artifacts) computes all four premises and returns
 verdict **no**: `exercised` is true, while `conformant`, `executable`,
-and `closed` are false, with every remaining encoding, execution, and
-closure blocker named inside the artifact.
+and `closed` are false, with the pinned certificate naming the
+blockers recorded by its checks.
 
 Subsequent internal audits on the pinned `96d5e7c1` generated
 compositions also identified two encoding defects beyond the
@@ -769,6 +822,11 @@ content-value bases, quota state, entry-specific exceptions,
 collection-date semantics, and sub-day cutoffs remain outside the
 function described here. Weighted rate analysis is delegated to the
 companion paper [@tariff_rates_companion].
+
+```{=html}
+<div id="related-work"></div>
+<div id="toc-related-work"></div>
+```
 
 # Related work {#sec-related}
 
@@ -836,6 +894,11 @@ versioned by the issuing agency, and the reference tracker already
 exists — and the 2025–26 record supplies the volatility that makes the
 exercise informative rather than ornamental.
 
+```{=html}
+<div id="data-and-code-availability"></div>
+<div id="toc-data-and-code-availability"></div>
+```
+
 # Data and code availability {#sec-availability}
 
 The rules layer is distributed across committed open-source projects.
@@ -863,7 +926,14 @@ review-round counts remain development provenance.
 - Witness snapshot: `axiom-oracles` `dc1da3af067c50fa7138458faf3703b4b9efd7cb` (reconciliation report and dispositions)
 - Corpus feedstock: `axiom-corpus` `bef19f24206a9de4ef29d9ba2b5924f3cc6a00c6` (Revision 15 schedule and chapter-99 notes)
 - Generated schedule spine and compositions: `rulespec-us` `f062088f` (spine), `747d54f5` (compositions), `956a5474` (action-incidence tables), `96d5e7c1` (decoupled compositions and heading `9903.82.02` steel component)
-- Program certificate (`us-tariff-duty`): `axiom-oracles` `main` at `68ebb9cd7` (updated from initial mint `110b4dd6c` and re-mint `ea88758d2`)
+- Program certificate (`us-tariff-duty`): `axiom-oracles` at `68ebb9cd7`
+  (updated from initial mint `110b4dd6c` and re-mint `ea88758d2`).
+  [Certificate](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/certificates/us-tariff-duty.json),
+  [schedule report](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/detail/us-tariff-schedule.json),
+  [exercise census](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/exercise-census.json)
+  and [receipt](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/axiom_oracles/bridges/exercise_receipts/us-tariff-schedule.json),
+  [execution receipt](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/executable/us-tariff-witness.json),
+  and [closure ledger](https://github.com/TheAxiomFoundation/axiom-oracles/blob/68ebb9cd7a4270ae9d7ad06b53a5e6680536468c/conformance/closure/us-tariff-duty.yaml).
 
 The gate evidence archive remains in the project lane pending archival
 release. No archival release accompanies this working paper.
@@ -879,6 +949,11 @@ The human author is responsible for all claims.
 {{< pagebreak >}}
 
 # Appendix: tables {.unnumbered}
+
+```{=html}
+<div id="table-1-conformance-scoreboard-at-the-pinned-snapshot-3"></div>
+<div id="toc-table-1-conformance-scoreboard-at-the-pinned-snapshot-3"></div>
+```
 
 | Quantity | Value |
 |---|---|
@@ -905,10 +980,15 @@ The human author is responsible for all claims.
 | Action-incidence layer (@sec-incidence) | 25 membership tables (12,227 grounded rows) + `9903.82.02` steel component | `rulespec-us` `956a5474`, `96d5e7c1` | Passes independent second-parser parity, oracle reconciliation, and coupling-cell gate |
 | Certificate: `conformant` | 9,913,304 quotient cells (68,417,040 full-universe; 1,150,452 components-only) | `axiom-oracles` `68ebb9cd7` | **False**: 0 unexplained, but 1,592,236 axiom-attributed-open units (forced-labor + Brazil §301) |
 | Certificate: `exercised` | 19,118,619 cases; 15 varied / 15 constant fields | `axiom-oracles` `68ebb9cd7` | **True**: strict audited bridges, constant entry facts disclosed |
-| Certificate: `executable` | 101 compiled chapter + witness programs | `axiom-oracles` `68ebb9cd7` | **False** (`computed_fail`): 10 replayed values on 1 non-promised witness output; SHA-256-only binary provenance |
-| Certificate: `closed` | `us-tariff-schedule-ensemble-v1` closure ledger | `axiom-oracles` `68ebb9cd7` | **False** (`computed_open`): 16 pending seed instruments (unknown denominator), 101 uncomposed modules, 31+ open dependencies |
+| Certificate: `executable` | 100 chapter schedule outputs + 1 witness output, compile-bound | `axiom-oracles` `68ebb9cd7` | **False** (`computed_fail`): 10 replayed values on 1 non-promised witness output; SHA-256-only binary provenance |
+| Certificate: `closed` | `us-tariff-schedule-ensemble-v1` closure ledger | `axiom-oracles` `68ebb9cd7` | **False** (`computed_open`): 16 pending seed instruments (unknown denominator), composition into a single program still open, 31+ open dependencies |
 
 : Schedule-scale generated artifacts, verification gates, and current `us-tariff-duty` certificate premises (@sec-generation and @sec-limits). Overall certificate verdict: **no** (`certified.value = false`). {#tbl-artifacts}
+
+```{=html}
+<div id="quarto-appendix"></div>
+<div id="quarto-bibliography"></div>
+```
 
 # References {.unnumbered}
 
